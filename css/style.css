@@ -1,0 +1,1036 @@
+:root {
+    --white-color: #F8F9FA;
+    --gren-color: #DCE5E2;
+}
+
+body {
+
+    font-family: "Readex Pro", "Arial", "sans-serif", ;
+    color: #000000;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+
+
+.wrapper {
+    max-width: 100%;
+    display: flex;
+    background-color: #ffffff;
+    min-width: 1440px;
+    justify-content: center;
+    justify-items: center;
+    min-height: 100%;
+    width: 100%;
+    overflow-x: hidden;
+    overflow: hidden;
+}
+
+
+
+.container {
+    margin: 0 73px 0 73px;
+    max-width: 1294px;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+.button {
+    width: 170px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    box-sizing: border-box;
+    border: 1px solid #000000;
+    border-radius: 200px;
+}
+
+
+
+
+
+/* ==================================================== */
+.nav__menu-arrow {
+    vertical-align: middle;
+}
+
+.nav {
+    margin: 0 0 108px;
+    display: flex;
+    position: fixed;
+    background-color: #fcfcfc;
+    box-shadow: 0 0 10px #0000004d;
+    height: 80px;
+    top: 0;
+    width: 1600px;
+    margin-left: calc(47.5% - 1600px / 2);
+    width: 1000%;
+    z-index: 1000;
+}
+
+.nav__content{
+    display: flex;
+    justify-content: center;
+
+}
+
+
+.nav__logo {
+    margin-left: 73px;
+    margin-top: 30px;
+    align-items: left;
+}
+
+.nav__navigation {
+    margin: 0 285px;
+}
+
+.nav__menu-list {
+    margin-top: 30px;
+    display: flex;
+}
+
+.nav__menu-item {
+    margin-left: 34px;
+}
+
+.nav__menu-link {
+    font-family: "Inter";
+    font-size: 14px;
+    line-height: 16.8px;
+    letter-spacing: 0%;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+.nav__actions {
+    display: flex;
+}
+
+.nav__actions-list {
+    display: flex;
+    margin-top: 28px;
+}
+
+.nav__actions-item:first-child {
+    margin-right: 21px;
+}
+
+/* =================== */
+
+
+
+
+/* ===================================================================== */
+.hero {
+    display: flex;
+    margin-top: 108px;
+    height: 550px;
+    border-radius: 30px;
+    background-color: var(--gren-color);
+}
+
+.hero__arrow--right {
+    margin: 263px 25px 263px 19px;
+    transform: rotate(180deg);
+}
+
+.hero__arrow--left {
+    justify-items: end;
+    margin: 263px 19px 263px 19px;
+}
+
+.hero__content {
+    margin: 145px 0 127px 24px;
+}
+
+.hero__title {
+    width: 588px;
+    height: 140px;
+    font-family: "Readex Pro";
+    font-size: 58px;
+    line-height: 69.6px;
+    text-align: left;
+}
+
+.hero__description {
+    font-family: "Inter";
+    font-size: 16px;
+    line-height: 19.2px;
+    text-align: left;
+    margin: 19px 0 30px 0;
+}
+
+.hero__btn-wrap {
+    margin-bottom: 127px;
+}
+
+.hero__btn {
+    font-family: "Inter";
+    font-size: 18px;
+    line-height: 21.6px;
+    text-align: left;
+    text-transform: capitalize;
+    background-color: var(--gren-color);
+}
+
+.hero__img {
+    min-width: 572px;
+    right: 17px;
+
+}
+
+.hero__img-src {}
+
+.hero__dots {
+    justify-content: center;
+    display: flex;
+    position: relative;
+    top: -35px;
+}
+
+.hero__dot {
+    margin-right: 34px;
+}
+
+
+/* ================================================= */
+.main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 75px 0 0 0;
+    align-items: center;
+}
+
+.device {}
+
+
+.device__technique__list {
+    display: flex;
+    flex-direction: column;
+    margin: 0 16px 0 0;
+}
+
+.device__title {
+    margin: 0 257px;
+    width: 780px;
+    height: 53px;
+    font-family: "Readex Pro";
+    font-size: 42px;
+    line-height: 52.5px;
+    text-align: center;
+}
+
+.device__description {
+    margin: 9px 333px 55px 333px;
+    max-width: 628px;
+    max-height: 34px;
+    font-family: "Readex Pro";
+    font-size: 14px;
+    line-height: 16.8px;
+    text-align: center;
+}
+
+.device__grid {
+    max-width: 1294px;
+    display: flex;
+}
+
+
+
+.device__col--left {
+    display: flex;
+    flex-direction: column;
+    margin-right: 16px;
+}
+
+.device__col--right {
+    display: flex;
+}
+
+.device__card {
+    display: flex;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+
+.device__card:hover {
+    transform: scale(1.01);
+    border: 3px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 0 10px rgba(255, 255, 1, 0.596);
+
+}
+
+.device__card-info {
+    margin: 0 42px 0 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.device__card--laptop {
+    margin: 0 0 72px 0;
+    width: 639px;
+    height: 472px;
+    display: flex;
+    flex-direction: column;
+}
+
+.device__card--watch{
+    width: 639px;
+    height: 270px;
+    display: flex;
+}
+
+.device__card--phone {
+    width: 312px;
+    height: 792px;
+    margin: 0 16px 0 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.device__card--tablet {
+    overflow: hidden;
+    width: 312px;
+    height: 792px;    
+    margin: 0 0 0 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.device__card-info--laptop {
+    
+}
+
+
+.device__card-info--watch {
+    width: 174.25px;
+    height: 95px;
+    margin: 87px 0 87px 42px;
+}
+
+.device__card-info--phone {
+    align-items: center;
+    margin: 41px 0 0 0;
+
+}
+
+.device__card-info--tablet {
+    align-items: center;
+    margin: 114px 39.5px 0 39.5px;
+    position: relative;
+    justify-content: center;
+}
+
+.device__card-category {
+    font-family: "Inter";
+     font-style: 'Regular';
+    text-align: right;
+     font-weight: 400;
+    font-size: 15px;
+    line-height: 19.2px;
+}
+
+.device__card-title {
+    font-family: "Readex Pro";
+     font-style: 'Regular';
+    text-align: right;
+    font-size: 32px;
+    line-height: 38.4px;
+}
+
+.device__card-category--center {
+    font-family: Inter;
+    font-size: 15px;
+    line-height: 19.2px;
+    text-align: center;
+}
+
+.device__card-title--center {
+    width: 250px;
+    height: 77px;
+    font-family: Readex Pro;
+    font-size: 32px;
+    line-height: 38.4px;
+    text-align: center;
+}
+
+
+
+.device__card-img--1 {
+    width: 500px;
+    height: 377px;
+}
+
+.device__card-img--2 {
+    max-width: 381px;
+    max-height: 270px;
+}
+
+.device__card-img--3 {
+    margin: 144px 0 0 16px;
+    width: 405px;
+    height: 367px;
+    overflow: hidden;
+}
+
+.device__card-img--4 {
+    margin: 42px 0 0 0;
+    overflow: hidden;
+    width: 467px;
+    height: 425px;
+    position: relative;
+    right: 25%;
+
+
+}
+
+
+
+/* =========================================== */
+
+
+/* ================================================================== */
+
+
+.discounts {
+
+    margin: 6px 0 56px 0;
+    justify-items: center;
+    justify-content: center;
+}
+
+.discounts__header {
+    margin-bottom: 56px;
+
+}
+
+
+
+.discounts__title {
+    font-family: "Readex Pro";
+    font-size: 42px;
+    line-height: 52.5px;
+    text-align: center;
+    margin: 72px 0 9px 0;
+}
+
+.discounts__subtitle {
+    font-family: "Readex Pro";
+    font-size: 13px;
+    line-height: 16.8px;
+    text-align: center;
+}
+
+.discounts__list {
+    display: flex;
+}
+
+.discounts__item {
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+}
+
+.discounts__item:hover {
+    transform: scale(1.05);
+}
+
+
+.discounts__item-name{
+    font-family: "Readex Pro";
+    font-size: 22px;
+    line-height: 27.5px;
+    margin-bottom: 9px;
+}
+
+.discounts__item-desc {
+    color: #4b4b4b;
+    font-family: "Inter";
+    font-size: 14px;
+    line-height: 16.8px;
+}
+
+.discounts__item-desc--1 {
+    width: 261px;
+    height: 34px;
+}
+
+.discounts__item-desc--2 {
+    width: 261px;
+    height: 51px;
+}
+
+.discounts__item-desc--3 {
+    width: 261px;
+    height: 51px;
+}
+
+.discounts__item-desc--4 {
+    width: 261px;
+    height: 51px;
+}
+
+.discounts__item-price {
+    font-family: "Inter";
+    font-size: 18px;
+    line-height: 21.6px;
+    margin-top: 8px;
+}
+
+.discounts__item-price--s {
+    font-family: "Inter";
+    font-size: 18px;
+    line-height: 21.6px;
+    margin-top: 25px;
+}
+
+.discounts__item--1 {
+    margin-right: 28.5px;
+    text-align: left;
+}
+
+.discounts__item--2 {
+    margin-right: 28px;
+    text-align: left;
+}
+
+.discounts__item--3 {
+    margin-right: 28.5px;
+    text-align: left;
+}
+
+.discounts__item--4 {
+    text-align: left;
+}
+
+.discounts__item-link{
+
+}
+
+
+.discounts__item-img--1 {
+    margin: 28px 28px 33px 28px;
+}
+
+.discounts__item-img--2 {
+    margin: 28px 28px 37px 28px;
+}
+
+/* ============================================ */
+
+.product {
+    justify-items: center;
+    justify-content: center;
+    margin: 0 0 75px 0;
+}
+
+
+
+.product__header {
+    margin-top: 74px;
+}
+
+.product__subtitle {
+    font-family: "Readex Pro";
+    font-size: 13px;
+    line-height: 16.8px;
+}
+
+.product__title {
+    margin: 0 0 30px 0;
+    font-family: "Readex Pro";
+    font-size: 28px;
+    line-height: 35px;
+}
+
+
+.product__list {
+    margin-top: 56px;
+    display: flex;
+
+}
+
+.product__item {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    background: #f8f9fa;
+    width: 413px;
+    height: 453px;
+    border-radius: 16px;
+    margin: 0 28px 0 0;
+    transition: transform 0.3s ease;
+}
+
+
+.product__item:hover {
+    transform: scale(1.05);
+}
+
+.product__item-subtitle {
+    font-family: "Readex Pro";
+    font-size: 13px;
+    line-height: 16.8px;
+    margin: 41px 0 0 0;
+}
+
+.product__item-title {
+    font-family: "Readex Pro";
+    font-size: 28px;
+    line-height: 35px;
+}
+
+.product__item-btn-link {
+    justify-items: center;
+    display: flex;
+}
+
+.product__item-btn-wrap {
+    margin: 30px 0 30px 0;
+    width: 190px;
+    height: 50px;
+    box-sizing: border-box;
+    border: 1px solid rgba(0, 0, 0, 1);
+    border-radius: 200px;
+    justify-items: center;
+    justify-content: center;
+}
+
+.product__item-btn {
+    font-family: "Inter";
+    font-size: 18px;
+    line-height: 21.6px;
+    text-align: center;
+    text-transform: capitalize;
+    margin: 14px 63px;
+    justify-items: center;
+    background: #f8f9fa;
+}
+
+/* ============================ */
+
+
+.ideas {
+    justify-items: center;
+    justify-content: center;
+
+
+}
+
+
+
+.ideas__header {
+    margin: 0 0 56px 0;
+}
+
+.ideas__title {
+    font-family: "Readex Pro";
+    font-size: 42px;
+    line-height: 52.5px;
+    text-align: center;
+    margin: 0 0 9px 0;
+}
+
+.ideas__subtitle {
+    font-family: "Readex Pro";
+    font-size: 13px;
+    line-height: 16.8px;
+    text-align: center;
+}
+
+.ideas__books {
+    width: 1294px;
+
+    display: flex;
+
+}
+
+.ideas__books-img {
+    border-radius: 16px;
+}
+
+.ideas__books__text {}
+
+.ideas__books-list {
+    width: 639px;
+    height: 292px;
+    margin: 0 0 0 35px;
+}
+
+.ideas__books-item {
+    font-family: "Inter";
+    font-size: 24px;
+    line-height: 30px;
+    text-align: left;
+
+}
+
+.ideas__books-item-1 {
+    width: 569px;
+    height: 60px;
+    margin: 14px 0 0 0;
+}
+
+.ideas__books-item-2 {
+    width: 600px;
+    height: 30px;
+    margin: 28px 0 0 0;
+}
+
+.ideas__books-item-3{
+    width: 521px;
+    height: 30px;
+    margin: 28px 0 0 0;
+}
+
+.ideas__books-item-4 {
+    width: 569px;
+    height: 60px;
+    margin: 28px 0 0 0;
+}
+
+.ideas__link {
+    margin: 74px 0 75px 0;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+.ideas__link-text {
+    justify-content: center;
+    font-family: "Inter";
+    font-size: 24px;
+    line-height: 28.8px;
+}
+
+
+/* ============================= */
+.search--engine {}
+
+
+.search--engine__title {
+    font-family: "Readex Pro";
+    font-size: 42px;
+    line-height: 52.5px;
+    margin: 0 0 24px 0;
+}
+
+.search-engine__body {
+    justify-items: center;
+}
+
+.search-engine__field {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    padding: 8px 20px;
+    width: 100%;
+    transition: all 0.3s ease;
+    width: 650px;
+    height: 60px;
+    box-sizing: border-box;
+    border: 1px solid #c5c5c5;
+    border-radius: 100px;
+    background: #f8f9fa;
+    margin: 0 395px 0 395px;
+}
+
+.search-engine__icon {
+    color: #000000;
+    margin-right: 12px;
+    flex-shrink: 0;
+}
+
+.search-engine__input {
+     font-family: "Inter";font-style: Regular;
+     font-weight: 400;
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 16px;
+     color: #000000;
+    background: transparent;
+}
+
+
+.search-engine__tags {
+    max-width: 660px;
+    max-height: 98px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin: 18.16px 390px 60.84px 390px;
+
+}
+
+
+.search-engine__tag:first-of-type {
+    margin-left: 59px;
+}
+
+
+
+.search-engine__tag {
+    font-family: "Inter";
+    font-style: "Regular";
+    padding: 12px 22px 13px 22px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    background-color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+    white-space: nowrap;
+    outline: none;
+}
+
+.search-engine__tag:hover {
+    background-color: #e0e0e0;
+    border-color: #ccc;
+}
+
+.search-engine__tag:active {
+    background-color: #d0d0d0;
+    border-color: #bbb;
+}
+
+.search__content {
+    margin: 18px 0 68px 0;
+}
+
+.search__content__line__list--1 {
+    display: flex;
+}
+
+.search__content__line__list--2 {
+    justify-content: center;
+    display: flex;
+}
+
+.search__content__item {
+    margin: 7px 0 0 7px;
+    box-sizing: border-box;
+    border: 1px solid #c5c5c5;
+    border-radius: 200px;
+    background: #ffffff;
+
+}
+
+.search__content__item__text {
+    font-family: Inter;
+    font-size: 14px;
+    line-height: 16.8px;
+    text-align: left;
+    margin: 12px 22px 13px 22px;
+}
+
+.offer {}
+
+.subscribe {
+
+    width: 935px;
+    height: 450px;
+    background-color: var(--gren-color);
+    border-radius: 16px;
+    justify-items: center;
+    margin: 0 252px 17px 253px;
+}
+
+.subscribe__title {
+    color: #000000;
+    font-family: 'Readex Pro';
+    font-size: 42px;
+    line-height: 52.5px;
+    text-align: center;
+    padding: 47px 0 9px 0;
+}
+
+.subscribe__subtitle {
+    color: #000000;
+    font-family: Inter;
+    font-size: 16px;
+    line-height: 19.2px;
+    text-align: center;
+    padding: 0 0 14px 0;
+}
+
+.subscribe__img {
+    margin: 0 0 14px 0;
+}
+
+
+
+.subscribe__form {
+    display: flex;
+    width: 100%;
+    margin: 14px 267px 0 268px;
+    max-width: 400px;
+    height: 50px;
+    background-color: #e2e9e6;
+    border: 1.5px solid #000;
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.subscribe__input {
+    font-family: "Inter";
+    font-size: 14px;
+    line-height: 16.8px;
+    flex-grow: 1;
+    border: none;
+    background: transparent;
+    padding: 0 25px;
+    outline: none;
+    color: #000;
+}
+
+.email-input::placeholder {
+    color: #000;
+    opacity: 0.8;
+}
+
+.subscribe__btn {
+    font-family: "Inter";
+    font-size: 14px;
+    line-height: 16.8px;
+    background-color: #000000;
+    color: #fff;
+    border: none;
+    padding: 0 35px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.subscribe__btn:hover {
+    background-color: #333;
+}
+
+
+/* ====================== */
+
+.footer {
+    justify-items: center;
+    background: #f8f9fa;
+}
+
+
+
+.footer__inner {
+    height: 378px;
+    margin: 0 73px 0 73px;
+    align-items: center;
+    display: flex;
+
+}
+
+.footer__brand {
+    text-align: left;
+    flex-direction: column;
+    margin: 45px 28px 0 0;
+    min-width: 394px;
+    min-height: 191px;
+
+}
+
+.footer__logo {
+    margin: 10px 213px 18px 0;
+}
+
+.footer__brand-text {
+    margin: 0 118px 0 0;
+    max-width: 304px;
+    max-height: 39px;
+    color: #000000;
+    font-family: 'Inter';
+    font-size: 16px;
+    line-height: 19.2px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.footer__nav {
+    margin: 44px 0 0 0;
+    display: flex;
+    width: 197px;
+    height: 191px;
+}
+
+.footer__nav-col {
+    padding-right: 28px;
+    min-width: 197px;
+    min-height: 191px;
+}
+
+.footer__nav-heading {
+    width: 132px;
+    height: 28px;
+    font-family: 'Readex Pro';
+    font-size: 22px;
+    line-height: 27.5px;
+    text-align: left;
+    margin-bottom: 19px;
+}
+
+.footer__nav-list {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.footer__nav-item {
+    width: 95px;
+    height: 22px;
+    font-family: 'Inter';
+    font-size: 17px;
+    line-height: 21.6px;
+    text-align: left;
+    margin: 0 0 14px 0;
+}
+
+.footer__introductory__mark {
+    margin-left: 73px;
+    display: flex;
+    border-top: solid 1px #4b4b4b30;
+    width: 1350px;
+    height: 78px;
+
+}
+
+.honest-sign {
+
+}
+
+.footer__introductory__mark__text {
+    margin: 52px 0 0 0;
+    line-height: 21.6px;
+    font-size: 18px;
+    text-align: left;
+}
+
+
+.footer__introductory__mark__text__readex {
+
+    font-family: 'Readex Pro';
+
+}
+
+.footer__introductory__mark__text__inter {
+    font-family: "Inter";
+}
+
+.footer__introductory__mark__text__svg {
+    margin: 52px 0 0 0;
+}
